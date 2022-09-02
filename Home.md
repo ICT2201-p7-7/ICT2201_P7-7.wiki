@@ -3,8 +3,8 @@
 The team project is about:
 
 ## Roles
-- Nicholas -
-- Elger - 
-- Shao Zhi -
+- Nicholas - Team Lead
+- Elger - QA Engineer
+- Shao Zhi - Full Stack Developer
 
 ## Requirements

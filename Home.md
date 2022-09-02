@@ -1,9 +1,10 @@
-Welcome to the Team-Project wiki!
+# Welcome to the Team-Project wiki!
 
 The team project is about:
 
-
-The roles for the team is:
+## Roles
 - Nicholas -
 - Elger - 
 - Shao Zhi -
+
+## Requirements

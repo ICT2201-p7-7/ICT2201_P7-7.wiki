@@ -1,4 +1,4 @@
-# Welcome to the Team-Project wiki!
+# Welcome to the P7-7 wiki!
 
 The team project is about creating a workload management system on the web for a Ferry Company
 

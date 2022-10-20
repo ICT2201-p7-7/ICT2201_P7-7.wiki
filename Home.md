@@ -3,9 +3,9 @@
 The team project is about creating a workload management system on the web for a Ferry Company
 
 ## Roles
-- Nicholas - Team Lead
-- Elger - QA Engineer
-- Shao Zhi - Full Stack Developer
+- Nicholas (nicholastwh) - Team Lead
+- Elger (regleyat) - QA Engineer
+- Shao Zhi (ShaoTheSloth) - Full Stack Developer
 
 ## Requirements
 ### Client meeting questions
